@@ -231,6 +231,23 @@ A curated guide to the best open-source, self-hosted alternatives to Google Driv
 
 ---
 
+## 🤖 AI Assistant — Alternatives to ChatGPT / Claude Desktop
+
+### 1. [Off Grid AI Desktop](https://github.com/off-grid-ai/off-grid-ai-desktop)
+| | |
+|---|---|
+| 🛠 Language | TypeScript (Electron + React) |
+| 📜 License | AGPL-3.0 |
+| 🕐 Last Updated | June 2026 (actively maintained) |
+
+**A full AI suite that runs entirely on your Mac.** Off Grid AI Desktop is an open-source macOS app that replaces cloud AI assistants with local models. Chat, image generation, transcription, and memory search all run on-device via llama.cpp, Stable Diffusion, and whisper - no account, no telemetry, no cloud.
+
+- **Key Features:** Local LLM chat (llama.cpp), on-device image generation (Stable Diffusion), voice dictation and transcription (whisper), personal memory and RAG search, clipboard manager, encrypted vault, and MCP connectors with approval-gated actions.
+- **Setup:** Download the signed macOS app from [getoffgridai.co/desktop](https://getoffgridai.co/desktop). Models are bundled and run locally - no server, API key, or Docker required. Source at [off-grid-ai/off-grid-ai-desktop](https://github.com/off-grid-ai/off-grid-ai-desktop).
+- **Best for:** Mac users who want a private, local replacement for ChatGPT and Claude desktop apps, with all data staying on their own device.
+
+---
+
 ## 🗺️ Quick Comparison Matrix
 
 | Category | Project | Stars | Language | License | Self-Host Ease |
@@ -248,6 +265,7 @@ A curated guide to the best open-source, self-hosted alternatives to Google Driv
 | 🔐 Passwords | Vaultwarden | 61.9K | Rust | AGPL-3.0 | ⭐⭐⭐⭐⭐ |
 | 🔐 Passwords | Bitwarden | 19.1K | C# | AGPL-3.0 | ⭐⭐⭐ |
 | 🔐 Passwords | Passbolt | 6.0K | PHP | AGPL-3.0 | ⭐⭐⭐ |
+| 🤖 AI Assistant | Off Grid AI Desktop | - | TypeScript | AGPL-3.0 | ⭐⭐⭐⭐⭐ |
 
 ---
 
